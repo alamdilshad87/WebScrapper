@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Data
+data/pages/
+data/pdfs/
+
+# OS
+.DS_Store
