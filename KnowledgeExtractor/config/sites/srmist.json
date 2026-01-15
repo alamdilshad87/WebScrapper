@@ -1,0 +1,6 @@
+{
+  "base_url": "https://www.srmist.edu.in",
+  "sitemap_index": "https://www.srmist.edu.in/sitemap.xml",
+  "crawl_delay": 1.0,
+  "max_pages": 5000
+}
